@@ -1,6 +1,6 @@
 # AnumatiOne (अनुमतिOne)
 ### Next-Generation Industrial Clearance & Compliance Operating System
-**Smart India Hackathon 2024 | Problem Statement ID: 26130**  
+**Smart India Hackathon 2026 | Problem Statement ID: SIH26130**  
 **Organization:** Government of Maharashtra (Maharashtra State Innovation Society / Industries Dept / MAITRI)
 
 ---
@@ -58,7 +58,7 @@ http://localhost:3000
 ### Running the Test Suite
 
 ```bash
-# Run all 39 unit tests
+# Run the unit tests
 npm test --workspace=apps/web
 ```
 
@@ -87,4 +87,4 @@ npm run build --workspace=apps/web
 ---
 
 ## 👥 Authors
-Developed for **Smart India Hackathon 2024** by Team **AnumatiOne**.
+Developed for **Smart India Hackathon 2026** by Team **AnumatiOne**.
